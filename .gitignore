@@ -1,0 +1,16 @@
+# Terraform: state и переменные с секретами в репозиторий не попадают
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+terraform/*.auto.tfvars
+
+# Ключи
+.env
+*.pem
+*-key.json
+
+.idea/
+.vscode/
+.DS_Store

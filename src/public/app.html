@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ДТП-Ассистент</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>ДТП-Ассистент</h1>
+    <p>Опишите аварию своими словами. Получите черновик заявления, список документов и ответ, нужна ли полиция.</p>
+  </div>
+</header>
+
+<main class="wrap grid">
+  <section class="input" aria-labelledby="h-in">
+    <h2 id="h-in">Что произошло</h2>
+    <form id="form">
+      <label for="text">Место, время, сколько машин, есть ли пострадавшие, полисы, сумма ущерба</label>
+      <textarea id="text" rows="9" maxlength="2000" required placeholder="Например: сегодня в 9 утра на Абая меня ударили сзади на светофоре…"></textarea>
+      <div class="row">
+        <span id="count" class="muted">0 / 2000</span>
+        <button id="submit" type="submit">Разобрать</button>
+      </div>
+    </form>
+    <p class="muted small">Готовые примеры:</p>
+    <div class="examples" id="examples"></div>
+    <p class="muted small">Учебный проект. Не вводите настоящие персональные данные. ИИН, телефоны, почта и госномера удаляются до отправки в модель.</p>
+  </section>
+
+  <section class="output" aria-live="polite">
+    <div id="empty" class="empty">Здесь появится черновик заявления.</div>
+    <div id="error" class="error" role="alert" hidden></div>
+    <article id="result" hidden>
+      <div id="route" class="route"><strong></strong><span></span></div>
+
+      <div id="clarify" class="clarify" hidden>
+        <h3>Не хватает данных</h3>
+        <ul id="questions"></ul>
+        <form id="clarify-form">
+          <label for="answer">Ответьте одним сообщением</label>
+          <textarea id="answer" rows="3" maxlength="2000" required></textarea>
+          <button type="submit">Уточнить</button>
+        </form>
+      </div>
+
+      <h3>Черновик заявления</h3>
+      <p id="summary" class="summary"></p>
+      <dl id="fields"></dl>
+
+      <h3>Что делать</h3>
+      <ol id="steps"></ol>
+
+      <h3>Документы для выплаты</h3>
+      <ul id="documents" class="docs"></ul>
+
+      <p id="meta" class="muted small"></p>
+    </article>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
