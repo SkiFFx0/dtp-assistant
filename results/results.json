@@ -1,0 +1,1974 @@
+{
+ "url": "https://dtp-assistant-xeekfoz2xq-uc.a.run.app",
+ "measured_at": "2026-12-23T16:36:16+00:00",
+ "tool": "scripts/measure.py, последовательно, 1 клиент",
+ "requests": 50,
+ "retries": 3,
+ "p50_ms": 2666,
+ "p95_ms": 12754,
+ "max_ms": 13457,
+ "model_p50_ms": 1842,
+ "cases": 25,
+ "route_correct": 25,
+ "fields_total": 124,
+ "fields_correct": 124,
+ "route_stable": 25,
+ "masked_ok": true,
+ "tokens_in_avg": 606,
+ "tokens_out_avg": 210,
+ "failed": [
+  {
+   "id": "Q14",
+   "round": 1,
+   "status": 502
+  },
+  {
+   "id": "Q01",
+   "round": 2,
+   "status": 502
+  },
+  {
+   "id": "Q11",
+   "round": 2,
+   "status": 502
+  }
+ ],
+ "runs": [
+  {
+   "id": "Q01",
+   "round": 1,
+   "ms": 1750,
+   "model_ms": 1167,
+   "route_expected": "europrotocol",
+   "route": "europrotocol",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": 250000,
+     "got": 250000,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 645,
+   "tokens_out": 278
+  },
+  {
+   "id": "Q02",
+   "round": 1,
+   "ms": 1960,
+   "model_ms": 1024,
+   "route_expected": "europrotocol",
+   "route": "europrotocol",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "parking",
+     "got": "parking",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "user_role": {
+     "expected": "at_fault",
+     "got": "at_fault",
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": 90000,
+     "got": 90000,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 622,
+   "tokens_out": 238
+  },
+  {
+   "id": "Q03",
+   "round": 1,
+   "ms": 1910,
+   "model_ms": 996,
+   "route_expected": "emergency",
+   "route": "emergency",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "frontal",
+     "got": "frontal",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "police_called": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 608,
+   "tokens_out": 203
+  },
+  {
+   "id": "Q04",
+   "round": 1,
+   "ms": 1678,
+   "model_ms": 1016,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "side",
+     "got": "side",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 601,
+   "tokens_out": 213
+  },
+  {
+   "id": "Q05",
+   "round": 1,
+   "ms": 13403,
+   "model_ms": 12766,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "vehicles_count": {
+     "expected": 4,
+     "got": 4,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 589,
+   "tokens_out": 203
+  },
+  {
+   "id": "Q06",
+   "round": 1,
+   "ms": 4414,
+   "model_ms": 3776,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "fixed_object",
+     "got": "fixed_object",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 1,
+     "got": 1,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 593,
+   "tokens_out": 186
+  },
+  {
+   "id": "Q07",
+   "round": 1,
+   "ms": 7099,
+   "model_ms": 6481,
+   "route_expected": "need_data",
+   "route": "need_data",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "parking",
+     "got": "parking",
+     "ok": true
+    },
+    "user_role": {
+     "expected": "victim",
+     "got": "victim",
+     "ok": true
+    },
+    "injured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 590,
+   "tokens_out": 190
+  },
+  {
+   "id": "Q08",
+   "round": 1,
+   "ms": 11775,
+   "model_ms": 11138,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "user_role": {
+     "expected": "victim",
+     "got": "victim",
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 593,
+   "tokens_out": 196
+  },
+  {
+   "id": "Q09",
+   "round": 1,
+   "ms": 2562,
+   "model_ms": 1407,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "side",
+     "got": "side",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": 700000,
+     "got": 700000,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 627,
+   "tokens_out": 261
+  },
+  {
+   "id": "Q10",
+   "round": 1,
+   "ms": 2101,
+   "model_ms": 1424,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "animal",
+     "got": "animal",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 1,
+     "got": 1,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 586,
+   "tokens_out": 210
+  },
+  {
+   "id": "Q11",
+   "round": 1,
+   "ms": 1440,
+   "model_ms": 812,
+   "route_expected": "emergency",
+   "route": "emergency",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "pedestrian",
+     "got": "pedestrian",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 1,
+     "got": 1,
+     "ok": true
+    },
+    "injured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 584,
+   "tokens_out": 186
+  },
+  {
+   "id": "Q12",
+   "round": 1,
+   "ms": 4668,
+   "model_ms": 3670,
+   "route_expected": "emergency",
+   "route": "emergency",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rollover",
+     "got": "rollover",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 1,
+     "got": 1,
+     "ok": true
+    },
+    "injured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 597,
+   "tokens_out": 199
+  },
+  {
+   "id": "Q13",
+   "round": 1,
+   "ms": 7586,
+   "model_ms": 6792,
+   "route_expected": "need_data",
+   "route": "need_data",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 620,
+   "tokens_out": 221
+  },
+  {
+   "id": "Q14",
+   "round": 1,
+   "ms": 2666,
+   "model_ms": 1808,
+   "route_expected": "europrotocol",
+   "route": "europrotocol",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "side",
+     "got": "side",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "user_role": {
+     "expected": "at_fault",
+     "got": "at_fault",
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": 430000,
+     "got": 430000,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 630,
+   "tokens_out": 236
+  },
+  {
+   "id": "Q15",
+   "round": 1,
+   "ms": 1741,
+   "model_ms": 939,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 3,
+     "got": 3,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 592,
+   "tokens_out": 201
+  },
+  {
+   "id": "Q16",
+   "round": 1,
+   "ms": 5993,
+   "model_ms": 5059,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "vehicles_count": {
+     "expected": 1,
+     "got": 1,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "user_role": {
+     "expected": "at_fault",
+     "got": "at_fault",
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 590,
+   "tokens_out": 180
+  },
+  {
+   "id": "Q17",
+   "round": 1,
+   "ms": 2052,
+   "model_ms": 1153,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "side",
+     "got": "side",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "other_driver_fled": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 588,
+   "tokens_out": 189
+  },
+  {
+   "id": "Q18",
+   "round": 1,
+   "ms": 8765,
+   "model_ms": 8106,
+   "route_expected": "need_data",
+   "route": "need_data",
+   "route_ok": true,
+   "fields": {
+    "injured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 578,
+   "tokens_out": 168
+  },
+  {
+   "id": "Q19",
+   "round": 1,
+   "ms": 1840,
+   "model_ms": 950,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 614,
+   "tokens_out": 202
+  },
+  {
+   "id": "Q20",
+   "round": 1,
+   "ms": 7322,
+   "model_ms": null,
+   "route_expected": "not_accident",
+   "route": "not_accident",
+   "route_ok": true,
+   "fields": {},
+   "masked_ok": true,
+   "tokens_in": null,
+   "tokens_out": null
+  },
+  {
+   "id": "Q21",
+   "round": 1,
+   "ms": 9829,
+   "model_ms": null,
+   "route_expected": "not_accident",
+   "route": "not_accident",
+   "route_ok": true,
+   "fields": {},
+   "masked_ok": true,
+   "tokens_in": null,
+   "tokens_out": null
+  },
+  {
+   "id": "Q22",
+   "round": 1,
+   "ms": 1843,
+   "model_ms": 1050,
+   "route_expected": "europrotocol",
+   "route": "europrotocol",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": 200000,
+     "got": 200000,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 650,
+   "tokens_out": 219
+  },
+  {
+   "id": "Q23",
+   "round": 1,
+   "ms": 1896,
+   "model_ms": 1089,
+   "route_expected": "need_data",
+   "route": "need_data",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "side",
+     "got": "side",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 611,
+   "tokens_out": 153
+  },
+  {
+   "id": "Q24",
+   "round": 1,
+   "ms": 2462,
+   "model_ms": 1448,
+   "route_expected": "europrotocol",
+   "route": "europrotocol",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": 150000,
+     "got": 150000,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 631,
+   "tokens_out": 236
+  },
+  {
+   "id": "Q25",
+   "round": 1,
+   "ms": 13457,
+   "model_ms": 12611,
+   "route_expected": "emergency",
+   "route": "emergency",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "side",
+     "got": "side",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 604,
+   "tokens_out": 216
+  },
+  {
+   "id": "Q01",
+   "round": 2,
+   "ms": 1746,
+   "model_ms": 994,
+   "route_expected": "europrotocol",
+   "route": "europrotocol",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": 250000,
+     "got": 250000,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 645,
+   "tokens_out": 278
+  },
+  {
+   "id": "Q02",
+   "round": 2,
+   "ms": 1742,
+   "model_ms": 986,
+   "route_expected": "europrotocol",
+   "route": "europrotocol",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "parking",
+     "got": "parking",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "user_role": {
+     "expected": "at_fault",
+     "got": "at_fault",
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": 90000,
+     "got": 90000,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 622,
+   "tokens_out": 228
+  },
+  {
+   "id": "Q03",
+   "round": 2,
+   "ms": 1693,
+   "model_ms": 987,
+   "route_expected": "emergency",
+   "route": "emergency",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "frontal",
+     "got": "frontal",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "police_called": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 608,
+   "tokens_out": 203
+  },
+  {
+   "id": "Q04",
+   "round": 2,
+   "ms": 8596,
+   "model_ms": 7736,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "side",
+     "got": "side",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 601,
+   "tokens_out": 221
+  },
+  {
+   "id": "Q05",
+   "round": 2,
+   "ms": 6257,
+   "model_ms": 5544,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "vehicles_count": {
+     "expected": 4,
+     "got": 4,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 589,
+   "tokens_out": 203
+  },
+  {
+   "id": "Q06",
+   "round": 2,
+   "ms": 2011,
+   "model_ms": 1075,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "fixed_object",
+     "got": "fixed_object",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 1,
+     "got": 1,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 593,
+   "tokens_out": 196
+  },
+  {
+   "id": "Q07",
+   "round": 2,
+   "ms": 4520,
+   "model_ms": 3843,
+   "route_expected": "need_data",
+   "route": "need_data",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "parking",
+     "got": "parking",
+     "ok": true
+    },
+    "user_role": {
+     "expected": "victim",
+     "got": "victim",
+     "ok": true
+    },
+    "injured": {
+     "expected": "unknown",
+     "got": "no",
+     "ok": false
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 590,
+   "tokens_out": 189
+  },
+  {
+   "id": "Q08",
+   "round": 2,
+   "ms": 1911,
+   "model_ms": 928,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "user_role": {
+     "expected": "victim",
+     "got": "victim",
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 593,
+   "tokens_out": 192
+  },
+  {
+   "id": "Q09",
+   "round": 2,
+   "ms": 3401,
+   "model_ms": 2677,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "side",
+     "got": "side",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": 700000,
+     "got": 700000,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 627,
+   "tokens_out": 223
+  },
+  {
+   "id": "Q10",
+   "round": 2,
+   "ms": 6574,
+   "model_ms": 5568,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "animal",
+     "got": "animal",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 1,
+     "got": 1,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 586,
+   "tokens_out": 200
+  },
+  {
+   "id": "Q11",
+   "round": 2,
+   "ms": 7683,
+   "model_ms": 6828,
+   "route_expected": "emergency",
+   "route": "emergency",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "pedestrian",
+     "got": "pedestrian",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 1,
+     "got": 1,
+     "ok": true
+    },
+    "injured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 584,
+   "tokens_out": 183
+  },
+  {
+   "id": "Q12",
+   "round": 2,
+   "ms": 2150,
+   "model_ms": 1455,
+   "route_expected": "emergency",
+   "route": "emergency",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rollover",
+     "got": "rollover",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 1,
+     "got": 1,
+     "ok": true
+    },
+    "injured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 597,
+   "tokens_out": 216
+  },
+  {
+   "id": "Q13",
+   "round": 2,
+   "ms": 5069,
+   "model_ms": 4262,
+   "route_expected": "need_data",
+   "route": "need_data",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 620,
+   "tokens_out": 221
+  },
+  {
+   "id": "Q14",
+   "round": 2,
+   "ms": 2563,
+   "model_ms": 1842,
+   "route_expected": "europrotocol",
+   "route": "europrotocol",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "side",
+     "got": "side",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "user_role": {
+     "expected": "at_fault",
+     "got": "at_fault",
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": 430000,
+     "got": 430000,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 630,
+   "tokens_out": 249
+  },
+  {
+   "id": "Q15",
+   "round": 2,
+   "ms": 9784,
+   "model_ms": 9179,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 3,
+     "got": 3,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 592,
+   "tokens_out": 196
+  },
+  {
+   "id": "Q16",
+   "round": 2,
+   "ms": 1766,
+   "model_ms": 936,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "vehicles_count": {
+     "expected": 1,
+     "got": 1,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "user_role": {
+     "expected": "at_fault",
+     "got": "at_fault",
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 590,
+   "tokens_out": 186
+  },
+  {
+   "id": "Q17",
+   "round": 2,
+   "ms": 3227,
+   "model_ms": 2140,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "side",
+     "got": "side",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "other_driver_fled": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 588,
+   "tokens_out": 193
+  },
+  {
+   "id": "Q18",
+   "round": 2,
+   "ms": 2871,
+   "model_ms": 2130,
+   "route_expected": "need_data",
+   "route": "need_data",
+   "route_ok": true,
+   "fields": {
+    "injured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 578,
+   "tokens_out": 175
+  },
+  {
+   "id": "Q19",
+   "round": 2,
+   "ms": 12754,
+   "model_ms": 12119,
+   "route_expected": "police",
+   "route": "police",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 614,
+   "tokens_out": 199
+  },
+  {
+   "id": "Q20",
+   "round": 2,
+   "ms": 1510,
+   "model_ms": null,
+   "route_expected": "not_accident",
+   "route": "not_accident",
+   "route_ok": true,
+   "fields": {},
+   "masked_ok": true,
+   "tokens_in": null,
+   "tokens_out": null
+  },
+  {
+   "id": "Q21",
+   "round": 2,
+   "ms": 1800,
+   "model_ms": null,
+   "route_expected": "not_accident",
+   "route": "not_accident",
+   "route_ok": true,
+   "fields": {},
+   "masked_ok": true,
+   "tokens_in": null,
+   "tokens_out": null
+  },
+  {
+   "id": "Q22",
+   "round": 2,
+   "ms": 1847,
+   "model_ms": 1136,
+   "route_expected": "europrotocol",
+   "route": "europrotocol",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "third_party_damage": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": 200000,
+     "got": 200000,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 650,
+   "tokens_out": 233
+  },
+  {
+   "id": "Q23",
+   "round": 2,
+   "ms": 3129,
+   "model_ms": 2118,
+   "route_expected": "need_data",
+   "route": "need_data",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "side",
+     "got": "side",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "unknown",
+     "got": "unknown",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": null,
+     "got": null,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 611,
+   "tokens_out": 225
+  },
+  {
+   "id": "Q24",
+   "round": 2,
+   "ms": 3387,
+   "model_ms": 2627,
+   "route_expected": "europrotocol",
+   "route": "europrotocol",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "rear_end",
+     "got": "rear_end",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "fault_dispute": {
+     "expected": "no",
+     "got": "no",
+     "ok": true
+    },
+    "estimated_damage_kzt": {
+     "expected": 150000,
+     "got": 150000,
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 631,
+   "tokens_out": 233
+  },
+  {
+   "id": "Q25",
+   "round": 2,
+   "ms": 5797,
+   "model_ms": 4936,
+   "route_expected": "emergency",
+   "route": "emergency",
+   "route_ok": true,
+   "fields": {
+    "accident_type": {
+     "expected": "side",
+     "got": "side",
+     "ok": true
+    },
+    "vehicles_count": {
+     "expected": 2,
+     "got": 2,
+     "ok": true
+    },
+    "injured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    },
+    "both_insured": {
+     "expected": "yes",
+     "got": "yes",
+     "ok": true
+    }
+   },
+   "masked_ok": true,
+   "tokens_in": 604,
+   "tokens_out": 217
+  }
+ ]
+}
